@@ -89,6 +89,20 @@
       max-width: 540px; margin: 0 auto 36px;
       line-height: 1.7;
     }
+    .hero-links {
+      display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;
+    }
+    .hero-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 16px; border-radius: 8px;
+      background: var(--surface); border: 1px solid var(--border);
+      color: var(--text); font-size: 13px; text-decoration: none;
+      transition: border-color 0.2s;
+    }
+    .hero-link:hover { border-color: var(--primary); text-decoration: none; }
+    .hero-link .link-icon { font-size: 16px; }
+    .hero-link.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .hero-link.primary:hover { background: #3d7df4; }
     .hero-meta {
       display: flex; justify-content: center; gap: 8px; flex-wrap: wrap;
     }
@@ -551,6 +565,17 @@
       <span class="hero-tag">uuskins.com</span>
       <span class="hero-tag">求购 + 供应模块</span>
       <span class="hero-tag">灰度发布</span>
+    </div>
+    <div class="hero-links" style="margin-top: 24px;">
+      <a href="https://petmona.app" target="_blank" class="hero-link primary">
+        <span class="link-icon">🎨</span> PetMona 产品上线
+      </a>
+      <a href="https://github.com/jordan-home/ai-engineering-portfolio" target="_blank" class="hero-link">
+        <span class="link-icon">📁</span> GitHub 仓库
+      </a>
+      <a href="mailto:2047441719@qq.com" class="hero-link">
+        <span class="link-icon">✉️</span> 联系我
+      </a>
     </div>
   </div>
 </section>
