@@ -526,8 +526,8 @@
     <span class="nav-logo">jordan<span>.</span>work</span>
     <ul class="nav-links">
       <li><a href="#workflow">工作流总览</a></li>
-      <li><a href="#steps">五步详解</a></li>
       <li><a href="#cases">功能案例</a></li>
+      <li><a href="#petmona">AI 产品实战</a></li>
       <li><a href="#tools">工具链</a></li>
     </ul>
   </div>
@@ -872,6 +872,63 @@
         <div class="ec-item">
           <span class="ec-icon">⏱️</span>
           <span class="ec-text"><strong>加载时序</strong>：骨架屏 → loading → 内容；error → 重试按钮——完整状态机覆盖，不出现中间态闪烁</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PETMONA CASE (NEW)
+═══════════════════════════════════════ -->
+<section class="cases-section" id="petmona" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-label reveal">03b · AI 产品实战</div>
+    <h2 class="section-title reveal">PetMona — AI 宠物肖像 SaaS（从 0 到 1 上线）</h2>
+    <p class="section-intro reveal">独立开发的全栈 AI 产品：用户上传宠物照片 → AI 生成 15 种艺术风格肖像 → 付费解锁 HD 或订购实体画。已部署上线，6 语言国际化，真实用户触达。</p>
+
+    <!-- Project cards -->
+    <div class="case-grid reveal">
+      <div class="case-card">
+        <div class="case-label">产品定位</div>
+        <div class="case-name">AI Pet Portrait Generator</div>
+        <div class="case-desc">
+          上传宠物照片，预览 15 种艺术风格（油画、水彩、赛博朋克、水墨等），免费水印预览，满意后付费解锁 HD 文件或订购 8×10/12×16 实体画。
+          已上线：<a href="https://petmona.app" target="_blank" style="color:var(--accent)">petmona.app</a>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-label">技术栈</div>
+        <div class="case-name">Next.js + TypeScript + Stripe</div>
+        <div class="case-desc">
+          Next.js App Router · React · TypeScript · Stripe 支付 · Vercel 部署 · 6 语言国际化（en/es/de/fr/pt-BR/it）· hreflang + x-default
+        </div>
+      </div>
+    </div>
+
+    <!-- Tech highlights -->
+    <div class="edge-cases reveal" style="margin-top:24px;">
+      <div class="ec-title">🔧 核心技术亮点</div>
+      <div class="ec-list">
+        <div class="ec-item">
+          <span class="ec-icon">🤖</span>
+          <span class="ec-text"><strong>AI 图像生成流水线</strong>：集成 fal.ai / Agnes AI 双 provider，服务端水印预览 → 付费解锁 HD（同一张图，不二次生成）。失败自动 fallback 到备用 provider。</span>
+        </div>
+        <div class="ec-item">
+          <span class="ec-icon">💳</span>
+          <span class="ec-text"><strong>多 SKU 支付系统</strong>：Stripe 集成，支持单张 HD（$3.99）、5 张包（$12.99）、礼品包（$6.99）、8×10 实体画（$36.99）、12×16 已装框画（$79）。地域智能降级（UK/AU 访客自动降级为 8×10）。</span>
+        </div>
+        <div class="ec-item">
+          <span class="ec-icon">🌍</span>
+          <span class="ec-text"><strong>全栈国际化</strong>：Next.js [locale] 路由，6 语言 i18n，hreflang 完整配置，JSON-LD Schema.org 全量覆盖（Organization / WebSite / SoftwareApplication / FAQPage）。</span>
+        </div>
+        <div class="ec-item">
+          <span class="ec-icon">📊</span>
+          <span class="ec-text"><strong>SEO + 内容矩阵</strong>：37 个品种落地页 + 15 种风格页 + 19 篇博客 + 6 个礼物场景，sitemap 410 URLs。付费投放 ¥2,500 后 0 订单，已转零成本社媒引流策略。</span>
+        </div>
+        <div class="ec-item">
+          <span class="ec-icon">⚡</span>
+          <span class="ec-text"><strong>工程化基建</strong>：Vercel 自动化部署，Claude Code 辅助开发，GA4/Meta Pixel/Pinterest 全链路追踪，退出意向留资（+3 预览激励）。</span>
         </div>
       </div>
     </div>
