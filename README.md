@@ -4,7 +4,7 @@
 
 ## 在线演示
 
-- **Portfolio 主页**: https://ai-engineering-portfolio.vercel.app
+- **Portfolio 主页**: https://ai-engineering-portfolio-one.vercel.app
 - **PetMona 产品**: https://petmona.app
 
 ---
@@ -26,7 +26,7 @@
 
 **核心亮点**:
 - AI 图像生成流水线，自动 fallback
-- 地域智能降级（UK/AU 访客自动降级 SKU）
+- $3.99 高清解锁包含私密礼物页；$79 装裱画仅配送美国和加拿大
 - JSON-LD Schema.org 全量覆盖
 - 37 品种页 + 15 风格页 + 19 博客，sitemap 410 URLs
 
