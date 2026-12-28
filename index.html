@@ -24,6 +24,7 @@
       --code-bg:  #080a0f;
     }
     html { scroll-behavior: smooth; }
+    html:has(#cases:target) { scroll-behavior: auto; overflow-anchor: none; }
     body {
       font-family: 'Inter', system-ui, sans-serif;
       background: var(--bg);
@@ -1042,6 +1043,7 @@
     }
     window.addEventListener('load', async () => {
       await document.fonts.ready;
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
       if (!pending.signal.aborted && location.hash === '#cases') {
         document.getElementById('cases').scrollIntoView({ behavior: 'instant' });
       }
