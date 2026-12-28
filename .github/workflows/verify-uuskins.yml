@@ -7,18 +7,18 @@ permissions:
 jobs:
   browser:
     runs-on: ubuntu-24.04
+    container: mcr.microsoft.com/playwright:v1.56.1-noble
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: d2e27dcee0b72315cccdd9bea16f9eebdac0b6c9
+          ref: ec80599e5fb22727bf161ae057fd476b661b6781
           persist-credentials: false
       - name: Test exact candidate in Chromium and WebKit
         run: |
           mkdir shots
           npm install --prefix "$RUNNER_TEMP/qa" --ignore-scripts --no-audit --no-fund playwright@1.56.1
-          "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium webkit
-          sudo apt-get install -y fonts-noto-cjk
+          export HOME=/root
           NODE_PATH="$RUNNER_TEMP/qa/node_modules" node <<'JS'
           const {chromium,webkit}=require('playwright');
           const fs=require('node:fs');
