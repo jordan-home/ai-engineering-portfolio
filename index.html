@@ -1034,6 +1034,21 @@
 </footer>
 
 <script>
+  // Web fonts can reflow earlier sections during a direct link to the case study.
+  if (location.hash === '#cases' && performance.getEntriesByType('navigation')[0]?.type === 'navigate') {
+    const pending = new AbortController();
+    for (const event of ['pointerdown', 'touchstart', 'wheel', 'keydown', 'hashchange']) {
+      window.addEventListener(event, () => pending.abort(), { once: true, passive: true, signal: pending.signal });
+    }
+    window.addEventListener('load', async () => {
+      await document.fonts.ready;
+      if (!pending.signal.aborted && location.hash === '#cases') {
+        document.getElementById('cases').scrollIntoView({ behavior: 'instant' });
+      }
+      pending.abort();
+    }, { once: true });
+  }
+
   const observer = new IntersectionObserver(
     entries => entries.forEach(e => e.isIntersecting && e.target.classList.add('visible')),
     { threshold: 0.08 }
