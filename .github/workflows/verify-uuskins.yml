@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
@@ -18,6 +18,7 @@ jobs:
           mkdir shots
           npm install --prefix "$RUNNER_TEMP/qa" --ignore-scripts --no-audit --no-fund playwright@1.56.1
           "$RUNNER_TEMP/qa/node_modules/.bin/playwright" install --with-deps chromium webkit
+          sudo apt-get install -y fonts-noto-cjk
           NODE_PATH="$RUNNER_TEMP/qa/node_modules" node <<'JS'
           const {chromium,webkit}=require('playwright');
           const fs=require('node:fs');
@@ -26,7 +27,7 @@ jobs:
            let errors=0;
            for(const [name,engine] of Object.entries({chromium,webkit})){
            const browser=await engine.launch();
-           for(const width of [1440,1024,768,430,390,375,360,320]){
+           for(const batch of [[1440,1024,768,430],[390,375,360,320]])await Promise.all(batch.map(async width=>{
            const mobile=width<=640;
            const page=await browser.newPage({viewport:{width,height:844},isMobile:mobile,hasTouch:mobile,locale:'zh-CN'});
            const issues=[];
@@ -53,7 +54,7 @@ jobs:
            }catch(e){console.log(name,width,e.message);issues.push('exception')}
            if(issues.length)errors++;
            await page.close()
-           }
+           }))
            await browser.close()
            }
            process.exitCode=errors?1:0
