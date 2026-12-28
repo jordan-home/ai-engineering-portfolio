@@ -34,21 +34,17 @@
 
 ---
 
-### 2. uuskins.com — C2C 饰品交易平台
+### 2. UUSKINS — 国际 CS2 饰品交易平台
 
 **状态**: 已上线
 
-**简介**: 2023–2026 年参与 UUSKINS 国际 CS2 饰品交易平台从 0 到 1 的建设，负责求购与供应模块的前端开发。
+**简介**: 2023–2026 年任职期间，我全程参与了 UUSKINS 从 0 到 1 的前端研发，工作包括买家求购和卖家供应流程的页面开发与接口对接。
 
-**技术栈**:
-- Next.js + React
-- 灰度发布系统（服务端配置，不改代码切换）
-- Apifox Mock 测试
+**English**: During my time at the company (2023–2026), I helped build UUSKINS, a global CS2 skin marketplace, from concept through launch. I worked on the buyer request and seller offer screens and connected them to the platform’s APIs.
 
-**核心亮点**:
-- 真实人机协作工作流：Cursor + 人工 code review
-- 边缘场景全覆盖（接口异常、边界值、加载时序）
-- 灰度开关控制功能曝光比例
+**技术栈**: Next.js、React、TypeScript、Tailwind CSS
+
+**项目案例**: [买家求购与卖家供应](https://jordan-home.github.io/projects/uuskins/)
 
 ---
 

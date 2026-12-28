@@ -556,15 +556,15 @@
       <span class="line hl">从设计稿到上线的</span>
     </h1>
     <p class="hero-sub">
-      uuskins.com C2C饰品交易求购模块的真实人机协作过程。<br/>
-      不是 AI 写代码我检查，是真正有来有回的协作。
+      UUSKINS 是面向全球 CS2 玩家的饰品交易平台。<br/>
+      我参与了产品从 0 到 1 的前端研发，负责买家求购和卖家供应流程。
     </p>
     <div class="hero-meta">
       <span class="hero-tag">Cursor</span>
       <span class="hero-tag">Apifox</span>
-      <span class="hero-tag">uuskins.com</span>
-      <span class="hero-tag">求购 + 供应模块</span>
-      <span class="hero-tag">灰度发布</span>
+      <span class="hero-tag">UUSKINS</span>
+      <span class="hero-tag">求购与供应</span>
+      <span class="hero-tag">接口对接</span>
     </div>
     <div class="hero-links" style="margin-top: 24px;">
       <a href="https://petmona.app" target="_blank" class="hero-link primary">
@@ -587,7 +587,7 @@
   <div class="container">
     <div class="section-label reveal">01 · 工作流总览</div>
     <h2 class="section-title reveal">五步工作流总览</h2>
-    <p class="section-intro reveal">一个功能模块从拿到设计稿到上线，Jordan 和 AI 各自在哪些环节出力。</p>
+    <p class="section-intro reveal">以下是我用 Cursor 和 Apifox 辅助前端开发的工作流示例。</p>
 
     <!-- Big flow diagram -->
     <div class="big-flow reveal">
@@ -643,8 +643,8 @@
         <div class="big-flow-step">
           <div class="step-num sn5">5</div>
           <div class="step-content">
-            <div class="step-name">Apifox Mock 测试所有业务场景</div>
-            <div class="step-desc">Jordan 自己测：产品需求里的业务场景 + 自己想的边缘场景（接口异常、返回异常）</div>
+            <div class="step-name">用 Apifox Mock 检查关键业务场景</div>
+            <div class="step-desc">模拟正常返回、空数据和接口异常，检查页面反馈</div>
             <div class="step-tools" style="margin-top:6px">
               <span class="step-tool tool-apifox">Apifox</span>
               <span class="step-tool tool-jordan">Jordan 测试</span>
@@ -665,12 +665,12 @@
       <div class="summary-card">
         <div class="sc-label">质量把控</div>
         <div class="sc-value">人在关键节点把关</div>
-        <div class="sc-note">定方案（Step 1）→ 逐批 review（Step 2）→ 手动调优（Step 4）→ 全面测试（Step 5）</div>
+        <div class="sc-note">定方案（Step 1）→ 逐批 review（Step 2）→ 手动调优（Step 4）→ 关键场景测试（Step 5）</div>
       </div>
       <div class="summary-card">
         <div class="sc-label">工程化上线</div>
-        <div class="sc-value">灰度开关控制 + Mock 测试先行</div>
-        <div class="sc-note">服务端配置灰度，不改代码即可切换，回滚也靠配置</div>
+        <div class="sc-value">上线前的检查示例</div>
+        <div class="sc-note">用 Mock 检查不同配置下的页面表现</div>
       </div>
     </div>
   </div>
@@ -703,7 +703,7 @@
         <div class="step-row-value"><span class="highlight">Jordan 是方案的输出主体</span>，Cursor 提供前端最佳实践建议，Jordan 判断采纳哪些，最终方案 Jordan 拍板</div>
 
         <div class="step-row-label" data-label="📦 产出"><span class="lbl-icon">📦</span><span>产出</span></div>
-        <div class="step-row-value">技术方案：模块划分 / 目录结构 / 接口设计 / 状态管理方案 / 灰度开关设计</div>
+        <div class="step-row-value">前端方案包括模块划分、目录结构、接口对接和状态管理</div>
 
       </div>
     </div>
@@ -749,7 +749,7 @@
         <div class="step-row-value"><span class="highlight">是 Jordan 推动 Cursor 做的</span>，不是等 bug 出现再修。Jordan 审查补漏清单，确认采纳或补充</div>
 
         <div class="step-row-label" data-label="📦 产出"><span class="lbl-icon">📦</span><span>产出</span></div>
-        <div class="step-row-value">边缘场景覆盖清单 + 已处理的兜底逻辑（空状态、超时重试、边界值）</div>
+        <div class="step-row-value">待检查的边缘场景清单，例如空状态、超时重试和输入边界</div>
 
       </div>
     </div>
@@ -781,21 +781,21 @@
     <div class="step-card reveal">
       <div class="step-card-header">
         <div class="step-num-lg sn5">5</div>
-        <div class="step-card-title">Apifox Mock 测试所有业务场景 <span>// Jordan 自己想的边缘场景也要测</span></div>
+        <div class="step-card-title">用 Apifox Mock 检查关键业务场景 <span>// 正常与异常响应</span></div>
         <div class="step-role role-human">👤 Jordan 验证</div>
       </div>
       <div class="step-rows">
         <div class="step-row-label" data-label="🎯 目标"><span class="lbl-icon">🎯</span><span>目标</span></div>
-        <div class="step-row-value">用 Mock 模拟各种接口调用场景，覆盖正常场景 + 产品需求里写的场景 + Jordan 自己想的边缘场景</div>
+        <div class="step-row-value">根据需求选取典型场景，检查页面如何响应不同的接口返回值</div>
 
         <div class="step-row-label" data-label="🔧 工具"><span class="lbl-icon">🔧</span><span>工具</span></div>
-        <div class="step-row-value"><code>Apifox</code> — Mock 各种场景：正常返回、空数据、接口 500、超时、灰度开关不同状态</div>
+        <div class="step-row-value"><code>Apifox</code> — 可模拟正常返回、空数据、接口 500 和超时</div>
 
         <div class="step-row-label" data-label="👤 Jordan 介入"><span class="lbl-icon">👤</span><span>Jordan</span></div>
-        <div class="step-row-value">不只是测产品需求里的业务场景，<span class="highlight">Jordan 还会想自己的边缘场景</span>：接口异常了页面怎么表现、返回数据格式不对怎么兜底。切换真实接口时代码零改动</div>
+        <div class="step-row-value"><span class="highlight">检查用户能否继续操作</span>，例如请求超时后能否重试，已填内容是否保留</div>
 
         <div class="step-row-label" data-label="📦 产出"><span class="lbl-icon">📦</span><span>产出</span></div>
-        <div class="step-row-value">全场景测试通过的接口层代码，切换真实接口成本为零——说明代码干净、接口抽象到位</div>
+        <div class="step-row-value">记录测试条件、预期反馈和实际表现，标出需要进一步联调的问题</div>
 
       </div>
     </div>
@@ -808,27 +808,27 @@
 <section class="cases-section" id="cases">
   <div class="container">
     <div class="section-label reveal">03 · 功能案例</div>
-    <h2 class="section-title reveal">功能案例：uuskins.com 求购 + 供应模块</h2>
-    <p class="section-intro reveal">2023–2026 年参与 UUSKINS 国际 CS2 饰品交易平台从 0 到 1 的建设，以下为我负责的求购与供应前端模块案例。</p>
+    <h2 class="section-title reveal">UUSKINS · 买家求购与卖家供应</h2>
+    <p class="section-intro reveal">2023–2026 年任职期间，我全程参与了 UUSKINS 从 0 到 1 的前端研发，工作包括买家求购和卖家供应流程的页面开发与接口对接。<br/><span lang="en">During my time at the company (2023–2026), I helped build UUSKINS, a global CS2 skin marketplace, from concept through launch. I worked on the buyer request and seller offer screens and connected them to the platform’s APIs.</span></p>
 
     <!-- Two module cards -->
     <div class="case-grid reveal">
       <div class="case-card">
-        <div class="case-label">Case 01</div>
-        <div class="case-name">求购模块</div>
-        <div class="case-desc">买家提交意愿单——填写商品信息、期望价格、数量，由 Jordan 负责前端。多入口（列表页、搜索页、Banner 入口），灰度开关控制新逻辑曝光比例。</div>
+        <div class="case-label" lang="en">Buyer requests</div>
+        <div class="case-name">买家求购</div>
+        <div class="case-desc">买家填写想购买的饰品、期望价格和数量。我参与开发求购页面，对接提交求购请求的接口。</div>
       </div>
       <div class="case-card">
-        <div class="case-label">Case 02</div>
-        <div class="case-name">供应模块</div>
-        <div class="case-desc">卖家商品满足求购条件时主动供应给买家。当库存=0 时显示已售罄，边界值处理到位。</div>
+        <div class="case-label" lang="en">Seller offers</div>
+        <div class="case-name">卖家供应</div>
+        <div class="case-desc">卖家根据求购条件提供符合要求的饰品。我参与开发供应页面，对接供应流程的业务接口。</div>
       </div>
     </div>
 
     <!-- Gray switch diagram -->
     <div class="gray-switch reveal">
-      <div class="gs-title">🚦 灰度开关 — 服务端下发</div>
-      <div class="gs-sub">服务端配置控制，不改代码发版，部分用户看到新逻辑，部分用户看到旧逻辑</div>
+      <div class="gs-title">🚦 设计示例 · 前端如何读取灰度开关</div>
+      <div class="gs-sub">以下用伪代码说明前端如何根据配置选择新旧流程，仅作设计示意。</div>
 
       <div class="gs-diagram">
         <div class="gs-line">
@@ -854,11 +854,11 @@
         </div>
         <div class="gs-line">
           <div class="gs-cond">
-            <span>⚙️ 服务端配置改 100% → 新逻辑全量</span>
+            <span>⚙️ 发现异常</span>
             <span class="gs-arrow">→</span>
-            <span>无需改代码</span>
+            <span>关闭开关</span>
           </div>
-          <div class="gs-result red">→ 一键回滚</div>
+          <div class="gs-result red">→ 恢复旧逻辑</div>
         </div>
       </div>
 
@@ -880,23 +880,23 @@
 
     <!-- Edge cases -->
     <div class="edge-cases reveal">
-      <div class="ec-title">🔍 边缘场景（Jordan 自己想的边缘场景 + 全局补漏阶段覆盖）</div>
+      <div class="ec-title">🔍 前端检查示例</div>
       <div class="ec-list">
         <div class="ec-item">
           <span class="ec-icon">🚫</span>
-          <span class="ec-text"><strong>接口异常</strong>：接口 500、网络超时——每个异常状态都有兜底 UI，不让用户看到白屏</span>
+          <span class="ec-text"><strong>接口异常</strong>：遇到 500 错误或超时，页面能否提示原因并提供重试入口？</span>
         </div>
         <div class="ec-item">
           <span class="ec-icon">📏</span>
-          <span class="ec-text"><strong>边界值</strong>：库存=0 显示「已售罄」、价格超长字段截断、最大输入限制拦截——Jordan 逐项对照设计稿核验</span>
+          <span class="ec-text"><strong>边界值</strong>：库存为零时，卖家还能提交吗？输入的数量超过上限时，页面如何提示？</span>
         </div>
         <div class="ec-item">
           <span class="ec-icon">🔀</span>
-          <span class="ec-text"><strong>灰度分支</strong>：开关 0% / 部分曝光 / 100% 三种情况的前端表现都正确——Apifox Mock 三个场景逐一验证</span>
+          <span class="ec-text"><strong>灰度分支</strong>：如果使用灰度开关，开启和关闭时是否分别进入预期流程？</span>
         </div>
         <div class="ec-item">
           <span class="ec-icon">⏱️</span>
-          <span class="ec-text"><strong>加载时序</strong>：骨架屏 → loading → 内容；error → 重试按钮——完整状态机覆盖，不出现中间态闪烁</span>
+          <span class="ec-text"><strong>加载时序</strong>：提交后是否显示等待状态？请求失败后，能否保留已填写的内容？</span>
         </div>
       </div>
     </div>
@@ -991,7 +991,7 @@
         </div>
         <div class="tool-role">Mock 接口 + 场景测试</div>
         <div class="tool-reason">
-          代码里不留调试代码，切换真实接口时代码零改动——说明接口抽象到位，工程化上线思维。
+          用 Mock 复现不同响应，再与真实接口联调，核对字段与页面反馈。
           <div class="tool-limit">需要提前定义接口结构，前期有一定定义成本。</div>
         </div>
       </div>
@@ -1009,7 +1009,7 @@
 
     <div class="tool-philosophy reveal">
       <strong>核心逻辑一句话：</strong>「不同工具做它最擅长的事」
-      — Cursor 一直在用，提效明显；Apifox 让代码干净、切换零成本；Claude 适合定方案，知道边界在哪里才是真懂。
+      Cursor 辅助编码和审查，Apifox 模拟接口响应，Claude 适合讨论技术方案。
     </div>
   </div>
 </section>
